@@ -1,0 +1,63 @@
+{
+  "name": "myarrupecompanion",
+  "version": "2.0.0",
+  "description": "AI-powered academic companion for students with multi-provider support",
+  "main": "index.html",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step required'",
+    "start": "netlify dev",
+    "deploy": "netlify deploy",
+    "deploy:prod": "netlify deploy --prod",
+    "test": "echo 'No tests yet'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "ai",
+    "student",
+    "academic",
+    "productivity",
+    "openai",
+    "claude",
+    "gemini",
+    "pwa",
+    "netlify"
+  ],
+  "author": "MyArrupeCompanion Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/myarrupecompanion.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/myarrupecompanion/issues"
+  },
+  "homepage": "https://myarrupecompanion.netlify.app",
+  "devDependencies": {
+    "netlify-cli": "^17.10.1"
+  },
+  "dependencies": {
+    "@netlify/functions": "^2.4.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "pwa": {
+    "name": "MyArrupeCompanion",
+    "short_name": "ArrupeAI",
+    "description": "Your AI-powered academic companion",
+    "theme_color": "#1e3a8a",
+    "background_color": "#ffffff",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "scope": "/",
+    "start_url": "/"
+  }
+}
